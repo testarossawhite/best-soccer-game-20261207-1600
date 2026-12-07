@@ -1,8 +1,8 @@
 # Golden Hour Derby
 
-[![make.fun competition](https://make.fun/bounty/best-soccer-game-20261207-1600/badge.svg?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun rank](https://make.fun/bounty/best-soccer-game-20261207-1600/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![make.fun reward](https://make.fun/bounty/best-soccer-game-20261207-1600/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/testarossawhite/best-soccer-game-20261207-1600/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/testarossawhite/best-soccer-game-20261207-1600/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 **Golden Hour Derby** — a top-down 2D soccer game for the make.fun
 competition [best-soccer-game-20261207-1600](https://make.fun/bounty/best-soccer-game-20261207-1600).
